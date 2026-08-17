@@ -1,0 +1,16 @@
+# 数据和模型（太大）
+data/
+models/
+index/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# OS
+.DS_Store
+
+# 临时
+*.bak
